@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TSRTC General Bus Pass Application</title>
+</head>
+<body>
+  
+    <center>
+        <div style="background-color: #e6ecff; text-align: center; padding: 20px; border-radius: 20px; margin-bottom: 20px;">
+        <img src="/image/Telangana_State_Road_Transport_Corporation_logo.png" alt="Logo" width="60">
+        <h2 style="color:blue; margin: 10px;">TELANGANA STATE ROAD TRANSPORT CORPORATION</h2>
+        <h3>GENERAL BUS PASS APPLICATION</h3>
+    </center>
+  </div>
+    <form>
+        <fieldset>
+            <legend style="background-color: lightskyblue; padding: 3px 10px; font-weight: bold;"><b> Applicant Details</b></legend>
+            <table width="100%">
+                <tr>
+                    <td>Name *</td>
+                    <td><input type="text" maxlength="20"><br><small style="color:red">(Maximum characters: 20)</small></td>
+                    <td>Father's / Guardian's Name *</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Date of birth *<br><small>(dd/mm/yyyy)</small></td>
+                    <td><input type="text"></td>
+                    <td>Gender *</td>
+                    <td>
+                        <input type="radio" name="gender"> Female
+                        <input type="radio" name="gender"> Male
+                    </td>
+                </tr>
+                <tr>
+                    <td>Age As on :</td>
+                    <td>
+                        <input type="text" size="2"> Year(s) 
+                        <input type="text" size="2"> Month(s) 
+                        <input type="text" size="2"> Day(s)
+                    </td>
+                    <td>Aadhaar No:</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>WhatsApp No *</td>
+                    <td><input type="text"></td>
+                    <td>E-mail Id *</td>
+                    <td><input type="email"></td>
+                </tr>
+                <tr>
+                    <td>Photo *</td>
+                    <td colspan="3"><input type="file"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend style="background-color: lightskyblue; padding: 3px 10px; font-weight: bold;"><b>Residential Address Details</b></legend>
+            <table width="100%">
+                <tr>
+                    <td rowspan="2">Applicant's Address *</td>
+                    <td rowspan="2">
+                        <textarea rows="3" cols="25"></textarea><br>
+                        <small style="color:red">(Maximum characters: 20)</small><br>
+                        <small>You have <input type="text" size="2" value="20" readonly> characters left.</small>
+                    </td>
+                    <td>District *</td>
+                    <td>
+                        <select>
+                            <option>HYDERABAD</option>
+                            <option>SECUNDRABAD</option>
+                            <option>MEDAK</option>
+                            <option>MEDCHAL-MALKAJGIRI</option>
+                            <option>SANGAREDDY</option>  
+                            <option>RANGAREDDY</option>
+                            <option>WARANGAL</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Village *</td>
+                    <td>
+                        <select>
+                            <option>RANJOLE</option>
+                            <option>KOHIR</option>
+                            <option>KAMKOLE</option>
+                            <option>HUGGELLY</option>
+                            <option>BUDERA</option>
+                            <option>JADI_MALKAPUR</option>
+                            <option>DIGWAL</option>
+
+
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mandal *</td>
+                    <td>
+                        <select>
+                            <option>AMBERPET</option>
+                            <option>ALWAL</option>
+                            <option>UPPAL</option>
+                            <option>CHEVELLA</option>
+                            <option>MEDCHAL</option>
+                            <option>DUNDIGAL</option>
+                            <option>GOLCONDA</option>
+
+                        </select>
+                    </td>
+                    <td>Pincode *</td>
+                    <td><input type="text"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend style="background-color: lightskyblue; padding: 3px 10px; font-weight: bold;"><b>Pass Type Details</b></legend>
+            <table width="100%">
+                <tr>
+                    <td>City *</td>
+                    <td>
+                        <select>
+                            <option>HYDERABAD</option>
+                            <option>WARANGAL</option>
+                            <option>NIZAMABAD</option>
+                            <option>NALGONDA</option>
+                            <option>SURYAPET</option>
+                            <option>SIDDIPET</option>
+                            <option>KOTHAGUDEM</option>
+                        </select>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Pass Type *</td>
+                    <td colspan="3">
+                        <select>
+                            <option>GREATER PASS</option>
+                            <option>ordinary passport (type p)</option>
+                            <option>official passport (type s)</option>
+                            <option>diplomatic passport (type d)</option>
+                            <option>orange passport (ecr category - mostly integrated into blue now)</option>
+                            <option>e-passport (biometric)</option>
+                            e-passport (biometric)
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>From Place District*</td>
+                    <td>
+                        <select>
+                            <option>---Select---</option>
+                        </select>
+                    </td>
+                    <td>To Place District*</td>
+                    <td>
+                        <select>
+                            <option>---Select---</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>From Place *</td>
+                    <td>
+                        <select>
+                            <option>---Select---</option>
+                        </select>
+                    </td>
+                    <td>To Place *</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Route* <span style="color:red">(From--Via--To)</span></td>
+                    <td colspan="3">
+                        <select style="width: 100%;">
+                            <option>Select</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend style="background-color: lightskyblue; padding: 3px 10px; font-weight: bold;"><b>Mode of Payment & Pass Collection</b></legend>
+            <table width="100%">
+                <tr>
+                    <td>Payment Mode *</td>
+                    <td>
+                        <select>
+                            <option>Select Payment Mode</option>
+                            <option>Upi</option>
+                            <option>Cards</option>
+                            <option>Cash</option>
+                            <option>Net Banking</option>
+                            <option>Digital Wallets</option>
+                        
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Pass Delivery Mode *</td>
+                    <td>
+                        <select>
+                            <option>Select Pass Delivery Mode</option>
+                            <option>Standard Delivery</option>
+                            <option>Express</option>
+                            <option>Same-Day-Delivery</option>
+                            <option>Slot-Based-Delivery</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Center at which you want to Collect Pass *</td>
+                    <td>
+                        <select>
+                            <option>---Select---</option>
+                            <option>hyderabad (begumpet): gowra trinity, sardar patel road.</option>
+                            <option>hyderabad (ameerpet): aditya trade center.</option>
+                            <option>hyderabad (toli chowki): siri building, raidurg.</option>
+                            <option>nizamabad: banala towers, pragathi nagar.</option>
+                            <option>karimnagar: sai nagar.</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <center>
+            <div style="background-color: darkred; color: white; display: inline-block; padding: 10px; font-style: italic; font-size: 20px;">
+                OGhxgF
+            </div>
+            <button type="button" style="width: 35px; height: 40px;">🔄</button>
+            <br><br>
+            <input type="text" placeholder="Enter Captcha">
+            <br><br>
+            <input type="submit" value="Submit" style="background-color:palevioletred; color: white; border: none; padding: 5px 15px;">
+        </center>
+
+    </form>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

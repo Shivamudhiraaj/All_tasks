@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TSRTC General Bus Pass Application</title>
+</head>
+<body>
+    
+      <div style="width: 100%; border: 1px solid #ccc; padding: 20px; font-family: Arial, sans-serif;">
+    
+    <div style="background-color: #e6ecff; text-align: center; padding: 20px; border-radius: 20px; margin-bottom: 20px;">
+        <img src="/image/Telangana_State_Road_Transport_Corporation_logo.png" alt="Logo" width="60"><br>
+        <h2 style="color: blue; margin: 10px 0;">TELANGANA STATE ROAD TRANSPORT CORPORATION</h2>
+        <h3 style="margin: 5px 0;">GENERAL BUS PASS APPLICATION</h3>
+    </div>
+
+    <form action="#" method="post">
+        <fieldset style="border: 1px solid #ddd;">
+            <legend style="background-color: #0056b3; color: white; padding: 3px 10px; font-weight: bold;">Applicant Details</legend>
+            
+            <table width="100%" cellpadding="5" border="0">
+                <tr>
+                    <td width="20%">Name <span style="color:red">*</span></td>
+                    <td>
+                        <input type="text" name="applicant_name" maxlength="20" required size="30"><br>
+                        <small style="color:red">(Maximum characters: 20)</small>
+                    </td>
+                    <td width="20%">Father's / Guardian's Name <span style="color:red">*</span></td>
+                    <td><input type="text" name="father_name" required size="30"></td>
+                </tr>
+                <tr>
+                    <td>Date of birth <span style="color:red">*</span><br><small style="color:blue">(dd/mm/yyyy)</small></td>
+                    <td><input type="text" name="dob" placeholder="dd/mm/yyyy" required size="30"></td>
+                    <td>Gender <span style="color:red">*</span></td>
+                    <td>
+                        <input type="radio" name="gender" value="female" required > Female
+                        <input type="radio" name="gender" value="male" required> Male
+                    </td>
+                </tr>
+                <tr>
+                    <td>Age As on :</td>
+                    <td>
+                        <input type="text" name="age_yy" size="2"> Year(s) 
+                        <input type="text" name="age_mm" size="2"> Month(s) 
+                        <input type="text" name="age_dd" size="2"> Day(s)
+                    </td>
+                    <td>Aadhaar No:</td>
+                    <td><input type="text" name="aadhaar" pattern="[0-9]{12}" title="Please enter 12 digit Aadhaar number" size="30"></td>
+                </tr>
+                <tr>
+                    <td>WhatsApp No <span style="color:red">*</span></td>
+                    <td><input type="tel" name="whatsapp" required size="30"></td>
+                    <td>E-mail Id <span style="color:red">*</span></td>
+                    <td><input type="email" name="email" required size="30"></td>
+                </tr>
+                <tr>
+                    <td>Photo <span style="color:red">*</span></td>
+                    <td colspan="3">
+                        <input type="file" name="photo" accept="image/*" required>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <button type="submit" style="background-color: #0056b3; color: white; padding: 10px 40px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; font-size: 16px;">
+                Submit
+            </button>
+        </div>
+    </form>
+</div>
+
+
+
+
+
+</body>
+</html>
